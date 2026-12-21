@@ -67,7 +67,7 @@ checkBtn.addEventListener('click', function check(){
         }else if(Number(guessInput.value) < random){
             i++;
             result.innerText = "The number is The number is larger";
-            player.innerHTML = names[i] + " to play";
+            player.innerText = names[i] + " to play";
         }
     }
 })
