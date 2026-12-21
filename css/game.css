@@ -1,6 +1,7 @@
 *{
     margin: 0px;
     padding: 0px;
+    font-family: system-ui;
 }
 
 header{
@@ -25,6 +26,7 @@ body{
 
 main{
     display: flex;
+    flex-direction: column;
     justify-content: center;
     width: 100%;
     height: 100vh;
@@ -32,9 +34,16 @@ main{
 }
 
 #inputs {
-    width: 80%;
+    width: 100%;
+    height: 50%;
     display: flex;
-    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#inputs label{
+    color: azure;
+    margin-top: 5px;
 }
 
 #inputs input{
@@ -43,11 +52,70 @@ main{
     border-radius: 8px;
     border: 0px;
     padding: 0px 5px;
-    margin: 0px 5px;
+    margin: 5px 5px;
     font-size: small;
 }
 
-#inputs button{
+#names{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+#names input{
+    width: 15%;
+    height: 30px;
+    border-radius: 8px;
+    border: 0px;
+    padding: 0px 5px;
+    margin: 5px 5px;
+    font-size: small;
+}
+
+#addBtn{
+    background: blue;
+    color: white;
+    padding: 5px;
+    border: 0px;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0px 0px 15px blue;
+}
+
+#addBtn:hover{
+    background: rgb(0, 38, 255);
+}
+
+#deleteBtn{
+    background: darkred;
+    color: white;
+    padding: 5px;
+    border: 0px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 0px 5px;
+}
+
+#deleteBtn:hover{
+    background: rgb(255, 28, 28);
+}
+
+#nameslist{
+    margin-bottom: 5px;
+    list-style: none;
+}
+
+#nameslist{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: rgb(0, 255, 208);
+    font-size: 150%;
+}
+
+#startBtn{
     height: 30px;
     width: 5%;
     padding: 5px;
@@ -59,7 +127,54 @@ main{
     transition: background 0.2s ease;
 }
 
-#inputs button:hover{
+#startBtn:hover{
+    background: rgb(0, 209, 0);
+    box-shadow: 0px 0px 15px rgb(0, 233, 0);
+}
+
+#theGame{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+#theGame h2{
+    color: azure;
+}
+
+#checkinput{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#PInputs{
+    width: 100%;
+    height: 30px;
+    border-radius: 8px;
+    border: 0px;
+    padding: 0px 5px;
+    margin: 5px 5px;
+    font-size: small;
+}
+
+#checkBtn{
+    width: 100%;
+    height: 30px;
+    padding: 5px;
+    background: rgb(1, 133, 1);
+    border: 0px;
+    border-radius: 8px;
+    color: whitesmoke;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+#checkBtn:hover{
     background: rgb(0, 209, 0);
     box-shadow: 0px 0px 15px rgb(0, 233, 0);
 }
