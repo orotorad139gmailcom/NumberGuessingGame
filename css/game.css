@@ -58,6 +58,7 @@ main{
 
 #names{
     display: flex;
+    flex-direction: column;
     width: 100%;
     justify-content: center;
     align-items: center;
@@ -65,7 +66,7 @@ main{
 }
 
 #names input{
-    width: 15%;
+    width: 20%;
     height: 30px;
     border-radius: 8px;
     border: 0px;
@@ -74,7 +75,15 @@ main{
     font-size: small;
 }
 
+#Buttons{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 80%;
+}
+
 #addBtn{
+    width: 20%;
     background: blue;
     color: white;
     padding: 5px;
@@ -117,7 +126,7 @@ main{
 
 #startBtn{
     height: 30px;
-    width: 5%;
+    width: 20%;
     padding: 5px;
     background: rgb(1, 133, 1);
     border: 0px;
@@ -182,4 +191,14 @@ main{
 #result{
     color: azure;
     margin: 10px;
+}
+
+@media (max-width: 600px){
+    #inputs input{
+        width: 50%;
+    }
+
+    #addBtn{
+        width: 30%;
+    }
 }
