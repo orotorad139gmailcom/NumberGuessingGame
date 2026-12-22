@@ -52,22 +52,22 @@ startBtn.addEventListener('click', function startGame(){
 });
 
 let i = 0;
-checkBtn.addEventListener('click', function check(){
-    while(true){
-        if(i > names.length - 1){
+let checkop = checkBtn.addEventListener('click', function check(){
+    if(Number(guessInput.value) == random){
+        result.innerText = names[i] + " The winner 🥳";
+    }else if(Number(guessInput.value) > random){
+        i++;
+        if(i >= names.length){
             i = 0;
         }
-        if(Number(guessInput.valuet) == random){
-            result.innerText = names[0] + " The winner 🥳";
-            break;
-        }else if(Number(guessInput.value) > random){
-            i++;
-            result.innerText = "The number is smaller"
-            player.innerText = names[i] + " to play";
-        }else if(Number(guessInput.value) < random){
-            i++;
-            result.innerText = "The number is The number is larger";
-            player.innerText = names[i] + " to play";
+        result.innerText = "The number is smaller"
+        player.innerText = names[i] + " to play";
+    }else if(Number(guessInput.value) < random){
+        i++;
+        if(i >= names.length - 1){
+            i = 0;
         }
+        result.innerText = "The number is larger";
+        player.innerText = names[i] + " to play";
     }
 })
